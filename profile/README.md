@@ -46,7 +46,7 @@ This research benefits from engagement with financial analysts, economists, data
 
 | Resource | Purpose |
 |----------|---------|
-| [**Organization CONTRIBUTING.md**](CONTRIBUTING.md) | General guidelines for engaging with EconObs |
+| [**Organization CONTRIBUTING.md**](../CONTRIBUTING.md) | General guidelines for engaging with EconObs |
 | **Repository CONTRIBUTING.md** | Tool-specific collaboration workflows |
 | **Issues with `research` tag** | Discussions around FININT methodologies |
 | **Issues with `good first issue` tag** | Entry points for new contributors |
